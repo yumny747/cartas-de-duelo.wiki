@@ -1,10 +1,10 @@
 Welcome to the cartas-de-duelo wiki!
 Juego de Cartas 
-Descripción
+Explicacion
 En este es un juego de cartas  se permite jugar con 2 a 4 jugadores. Cada jugador recibe un conjunto de cartas con valores y colores. Durante la partida, los jugadores eligen cartas y compiten en duelos basados en el color y valor de las carta lanzada por el primer jugador. El jugador con más puntos al final de la partida es el ganador.
 Requisitos
-•	Un compilador de C++ compatible con C++11 o superior (g++, MSVC, Clang, etc.).
-•	Un entorno de desarrollo como VS Code, Code::Blocks o cualquier terminal con soporte para C++.
+•Un compilador de C++ compatible con C++11 o superior (g++, MSVC, Clang, etc.).
+•Un entorno de desarrollo como VS Code, Code::Blocks o cualquier terminal con soporte para C++.
 Estructura del Proyecto
 El proyecto está compuesto por los siguientes archivos:
 main.cpp------ Archivo principal que gestiona el juego
@@ -27,7 +27,6 @@ Clases y Funcionalidades
 Carta
 Representa una carta con un valor y un color.
  
-
 
 Jugador
 Representa un jugador con un nombre, un conjunto de cartas y un puntaje.
